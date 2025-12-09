@@ -41,7 +41,7 @@ It allows users to perform common banking operations like checking balance, depo
     git clone https://github.com/AsadAntule/ATM-Simulation.git
 
 
-# 2.	▶️ Run the Python file
+#   2.▶️ Run the Python file
 
     python3 ATM_Simulation.py
 
